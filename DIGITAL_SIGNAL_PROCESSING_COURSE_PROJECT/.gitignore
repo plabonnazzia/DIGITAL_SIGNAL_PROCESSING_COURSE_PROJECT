@@ -1,0 +1,26 @@
+# MATLAB generated files
+*.asv
+*.m~
+
+# MATLAB autosave / backup
+*.matlab
+
+# Compiled MEX files
+*.mex*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Large binary data (keep small sample data in repo)
+Data/*.wav
+Data/*.mp3
+Data/*.mat
+!Data/.gitkeep
+
+# Generated figures (optional - keep figures in repo for report)
+# Figures/*.png
